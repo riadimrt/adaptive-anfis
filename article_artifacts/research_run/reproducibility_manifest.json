@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-09-21T01:01:47.802379+00:00",
+  "results_dir": "D:\\ga_anfis_q3_project_final_v9\\ga_anfis_q3\\results\\research_run",
+  "files_used": [
+    "aggregate.csv",
+    "comparisons.csv",
+    "config.json",
+    "datasets",
+    "metrics_long.csv",
+    "trace.csv"
+  ],
+  "note": "Evidence tables are descriptive outputs. Statistical and domain conclusions require inspection of temporal splits, labels, and assumptions."
+}

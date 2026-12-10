@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the articles below."
+type: software
+title: "Adaptive GA-ANFIS for Temporal-Drift-Aware Multi-Criteria Ranking: Reproducibility Package"
+authors:
+  - family-names: Susanto
+    given-names: Ferry
+    affiliation: "STMIK Surya Intan Kotabumi, Jl. Ibrahim Syarif No. 107, Cempedak, Kec. Kotabumi, Kabupaten Lampung Utara, Lampung 34517, Indonesia"
+  - family-names: Dinata
+    given-names: "Riadi Marta"
+    affiliation: "Institut Sains dan Teknologi Nasional (ISTN), Jl. Moch. Kahfi II No. 30, RT.13/RW.9, Srengseng Sawah, Kec. Jagakarsa, Kota Jakarta Selatan, DKI Jakarta 12640, Indonesia"
+repository-code: "https://github.com/riadimrt/adaptive-anfis"
+license: "Open"
+version: "1.0.0"
+date-released: "11 December 2026"

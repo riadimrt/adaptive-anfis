@@ -1,0 +1,7 @@
+model,shift_time,pre_mean_nrmse,threshold_110pct,disrupted,recovery_time_periods,status
+ANFIS-standard,6,0.007954399304366803,0.008749839234803485,True,,not_recovered_within_observed_horizon
+Adaptive ANFIS,6,0.0075954001845517935,0.008354940203006974,True,,not_recovered_within_observed_horizon
+Adaptive GA-ANFIS,6,0.008079676116817517,0.008887643728499268,True,,not_recovered_within_observed_horizon
+GA-ANFIS-static,6,0.00882531456854981,0.009707846025404792,True,,not_recovered_within_observed_horizon
+SAW,6,0.08843247041633812,0.09727571745797194,False,,not_disrupted
+WP,6,0.16178807785178437,0.1779668856369628,False,,not_disrupted

@@ -1,0 +1,16 @@
+{
+  "n_entities": 300,
+  "n_periods": 12,
+  "repetitions": 10,
+  "warmup": 3,
+  "window": 5,
+  "population": 24,
+  "generations": 30,
+  "scenarios": [
+    "gradual_drift",
+    "sudden_shift",
+    "nonlinear_noise"
+  ],
+  "seed": 20260919,
+  "top_k": 20
+}

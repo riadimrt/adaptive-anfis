@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-09-18T23:05:45.677646+00:00",
+  "results_dir": "/vercel/sandbox/data/ga_anfis_q3/results/demo",
+  "files_used": [
+    "aggregate.csv",
+    "comparisons.csv",
+    "config.json",
+    "metrics_long.csv",
+    "trace.csv"
+  ],
+  "note": "Evidence tables are descriptive outputs. Statistical and domain conclusions require inspection of temporal splits, labels, and assumptions."
+}
